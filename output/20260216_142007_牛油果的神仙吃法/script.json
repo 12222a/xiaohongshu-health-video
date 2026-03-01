@@ -1,0 +1,53 @@
+{
+  "title": "牛油果神仙吃法🥑",
+  "cover_text": "牛油果秘方",
+  "scenes": [
+    {
+      "scene_id": 0,
+      "type": "cover",
+      "image_prompt": "极简风格的牛油果切片摄影，白色背景，自然光，高分辨率",
+      "narration": ""
+    },
+    {
+      "scene_id": 1,
+      "type": "content",
+      "image_prompt": "切开的牛油果特写，展示果肉质地，自然光下拍摄",
+      "narration": "还在单调地吃牛油果沙拉？其实它有超多神仙吃法！",
+      "key_point": "牛油果误区"
+    },
+    {
+      "scene_id": 2,
+      "type": "content",
+      "image_prompt": "牛油果与鸡蛋一起打在碗中，准备制作早餐",
+      "narration": "只要加个鸡蛋，搅拌成奶昔，口感绵密，营养翻倍！",
+      "key_point": "牛油果鸡蛋奶昔"
+    },
+    {
+      "scene_id": 3,
+      "type": "content",
+      "image_prompt": "牛油果抹在吐司上，撒上黑芝麻，旁边放一杯豆浆",
+      "narration": "抹在吐司上，比奶油还香！配上黑芝麻，抗氧化满分！",
+      "key_point": "牛油果吐司"
+    },
+    {
+      "scene_id": 4,
+      "type": "content",
+      "image_prompt": "牛油果与香蕉、牛奶一起放入搅拌机，制作奶昔",
+      "narration": "加香蕉和牛奶打成奶昔，比奶茶还好喝，还健康！",
+      "key_point": "牛油果香蕉奶昔"
+    },
+    {
+      "scene_id": 5,
+      "type": "cta",
+      "image_prompt": "温馨的厨房场景，牛油果和各种健康食材摆放整齐",
+      "narration": "关注我，每天学一个养生小知识！",
+      "key_point": "关注不迷路"
+    }
+  ],
+  "bgm_mood": "cheerful",
+  "tags": [
+    "#牛油果吃法",
+    "#健康早餐",
+    "#养生食谱"
+  ]
+}

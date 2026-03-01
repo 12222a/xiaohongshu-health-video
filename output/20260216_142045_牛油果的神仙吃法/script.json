@@ -1,0 +1,53 @@
+{
+  "title": "牛油果神仙吃法✨",
+  "cover_text": "神仙吃法",
+  "scenes": [
+    {
+      "scene_id": 0,
+      "type": "cover",
+      "image_prompt": "极简风格的牛油果摄影，白色背景，自然光，高分辨率",
+      "narration": ""
+    },
+    {
+      "scene_id": 1,
+      "type": "content",
+      "image_prompt": "切开的牛油果特写，露出翠绿色的果肉，旁边放着一把小刀",
+      "narration": "姐妹们，牛油果虽然好吃，但吃不对等于白吃！",
+      "key_point": "正确吃法"
+    },
+    {
+      "scene_id": 2,
+      "type": "content",
+      "image_prompt": "牛油果切半，挖出果肉放入碗中，加入少量蜂蜜",
+      "narration": "先挖出果肉，加入一勺蜂蜜，用叉子捣成泥状",
+      "key_point": "蜂蜜拌制"
+    },
+    {
+      "scene_id": 3,
+      "type": "content",
+      "image_prompt": "牛油果泥中加入酸奶，搅拌均匀，呈现淡绿色",
+      "narration": "再加入两勺酸奶，搅拌均匀，这样营养翻倍哦！",
+      "key_point": "酸奶搭配"
+    },
+    {
+      "scene_id": 4,
+      "type": "content",
+      "image_prompt": "成品牛油果酸奶泥放在精致的玻璃杯中，撒上一些坚果碎",
+      "narration": "最后撒上坚果碎，口感丰富，饱腹感超强！",
+      "key_point": "坚果点缀"
+    },
+    {
+      "scene_id": 5,
+      "type": "cta",
+      "image_prompt": "温馨的早餐场景，阳光透过窗户洒在桌面上，摆放着牛油果酸奶杯",
+      "narration": "关注我，每天学一个养生小知识",
+      "key_point": "关注不迷路"
+    }
+  ],
+  "bgm_mood": "relaxed",
+  "tags": [
+    "#牛油果吃法",
+    "#养生早餐",
+    "#健康饮食"
+  ]
+}

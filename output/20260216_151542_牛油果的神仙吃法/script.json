@@ -1,0 +1,53 @@
+{
+  "title": "牛油果神仙吃法🥑",
+  "cover_text": "牛油果秘籍",
+  "scenes": [
+    {
+      "scene_id": 0,
+      "type": "cover",
+      "image_prompt": "极简风格的牛油果摄影，白色背景，自然光，高分辨率",
+      "narration": ""
+    },
+    {
+      "scene_id": 1,
+      "type": "content",
+      "image_prompt": "牛油果切开的特写，展示翠绿果肉，旁边放着一小勺蜂蜜",
+      "narration": "牛油果怎么吃才不单调？其实它和蜂蜜是绝配！",
+      "key_point": "牛油果+蜂蜜"
+    },
+    {
+      "scene_id": 2,
+      "type": "content",
+      "image_prompt": "牛油果捣成泥状，加入蜂蜜搅拌均匀的特写",
+      "narration": "只要把牛油果捣成泥，加入一勺蜂蜜，搅拌均匀就OK啦！",
+      "key_point": "简单易做"
+    },
+    {
+      "scene_id": 3,
+      "type": "content",
+      "image_prompt": "牛油果蜂蜜泥涂抹在吐司上的成品图，旁边放一杯绿茶",
+      "narration": "抹在吐司上，搭配一杯绿茶，就是超健康的早餐！",
+      "key_point": "健康早餐"
+    },
+    {
+      "scene_id": 4,
+      "type": "content",
+      "image_prompt": "牛油果蜂蜜泥装在精致小碗中的特写，撒上少许坚果碎",
+      "narration": "还可以加些坚果碎，口感更丰富，营养也更全面！",
+      "key_point": "营养升级"
+    },
+    {
+      "scene_id": 5,
+      "type": "cta",
+      "image_prompt": "温馨的厨房场景，阳光透过窗户洒在桌面上，摆放着牛油果和蜂蜜",
+      "narration": "关注我，每天学一个养生小知识",
+      "key_point": "关注不迷路"
+    }
+  ],
+  "bgm_mood": "relaxed",
+  "tags": [
+    "#牛油果吃法",
+    "#健康早餐",
+    "#养生小知识"
+  ]
+}

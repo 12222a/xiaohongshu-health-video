@@ -1,0 +1,53 @@
+{
+  "title": "牛油果神仙吃法✨",
+  "cover_text": "神仙吃法",
+  "scenes": [
+    {
+      "scene_id": 0,
+      "type": "cover",
+      "image_prompt": "极简风格的牛油果切片摄影，白色背景，自然光，高分辨率",
+      "narration": ""
+    },
+    {
+      "scene_id": 1,
+      "type": "content",
+      "image_prompt": "温馨的早餐场景，桌上放着一杯温水，晨光洒在桌面上",
+      "narration": "早上不知道怎么吃牛油果？其实只要简单几步，就能让它变身神仙早餐！",
+      "key_point": "神仙早餐"
+    },
+    {
+      "scene_id": 2,
+      "type": "content",
+      "image_prompt": "牛油果切半，挖出果肉放入碗中，旁边放有柠檬汁",
+      "narration": "把牛油果肉挖出来，加入一勺柠檬汁，这样能防止氧化变黑哦～",
+      "key_point": "防氧化秘诀"
+    },
+    {
+      "scene_id": 3,
+      "type": "content",
+      "image_prompt": "牛油果泥中加入希腊酸奶，用叉子搅拌成顺滑状态",
+      "narration": "加入两勺希腊酸奶，用叉子轻轻搅拌，口感绵密又营养加倍！",
+      "key_point": "绵密口感"
+    },
+    {
+      "scene_id": 4,
+      "type": "content",
+      "image_prompt": "装饰好的牛油果酸奶碗，上面撒上奇亚籽和蓝莓",
+      "narration": "最后撒上奇亚籽和新鲜水果，颜值爆表又超有料！",
+      "key_point": "颜值爆表"
+    },
+    {
+      "scene_id": 5,
+      "type": "cta",
+      "image_prompt": "温馨治愈的牛油果早餐成品图，阳光洒在食物上",
+      "narration": "关注我，每天学一个养生小知识",
+      "key_point": "关注不迷路"
+    }
+  ],
+  "bgm_mood": "cheerful",
+  "tags": [
+    "#牛油果神仙吃法",
+    "#养生早餐",
+    "#健康饮食"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "牛油果神仙吃法🥑",
+  "cover_text": "神仙吃法",
+  "scenes": [
+    {
+      "scene_id": 0,
+      "type": "cover",
+      "image_prompt": "极简风格的牛油果摄影，白色背景，自然光，高分辨率",
+      "narration": ""
+    },
+    {
+      "scene_id": 1,
+      "type": "content",
+      "image_prompt": "切开的牛油果特写，旁边放着蜂蜜和柠檬片，自然光下拍摄",
+      "narration": "还在只知道加盐？牛油果的隐藏吃法让你越吃越美！",
+      "key_point": "隐藏吃法"
+    },
+    {
+      "scene_id": 2,
+      "type": "content",
+      "image_prompt": "牛油果捣成泥，加入蜂蜜和柠檬汁，用勺子搅拌均匀",
+      "narration": "牛油果捣碎+蜂蜜+柠檬，天然面膜敷10分钟，皮肤水当当！",
+      "key_point": "天然面膜"
+    },
+    {
+      "scene_id": 3,
+      "type": "content",
+      "image_prompt": "牛油果切片放在吐司上，上面放一个煎蛋，撒上黑芝麻",
+      "narration": "牛油果+鸡蛋+全麦吐司，早餐这样吃，一整天都不饿！",
+      "key_point": "营养早餐"
+    },
+    {
+      "scene_id": 4,
+      "type": "content",
+      "image_prompt": "牛油果奶昔特写，杯壁上有水珠，旁边放一片薄荷叶装饰",
+      "narration": "牛油果+香蕉+牛奶打成奶昔，减脂期也能喝的美味！",
+      "key_point": "减脂奶昔"
+    },
+    {
+      "scene_id": 5,
+      "type": "cta",
+      "image_prompt": "温馨的厨房场景，桌上摆着各种牛油果制品，阳光洒进窗户",
+      "narration": "关注我，每天学一个养生小知识",
+      "key_point": "关注不迷路"
+    }
+  ],
+  "bgm_mood": "cheerful",
+  "tags": [
+    "#牛油果吃法",
+    "#养生食谱",
+    "#天然护肤"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+    "resolution": {
+        "width": 1080,
+        "height": 1920
+    },
+    "fonts": {
+        "title": "Microsoft YaHei",
+        "subtitle": "Microsoft YaHei",
+        "caption": "SimHei"
+    },
+    "colors": {
+        "title": "#FFFFFF",
+        "title_border": "#000000",
+        "caption": "#FFFAF0",
+        "caption_bg": "#00000080"
+    },
+    "layout": {
+        "title_y": "h*0.35",
+        "caption_y": "h*0.85"
+    },
+    "animation": {
+        "zoom_speed": 0.0015,
+        "transition_duration": 0.5
+    }
+}

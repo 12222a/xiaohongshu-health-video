@@ -1,0 +1,5 @@
+file 'output/20260216_201654_牛油果的神仙吃法/assets/scene_01.mp3'
+file 'output/20260216_201654_牛油果的神仙吃法/assets/scene_02.mp3'
+file 'output/20260216_201654_牛油果的神仙吃法/assets/scene_03.mp3'
+file 'output/20260216_201654_牛油果的神仙吃法/assets/scene_04.mp3'
+file 'output/20260216_201654_牛油果的神仙吃法/assets/scene_05.mp3'

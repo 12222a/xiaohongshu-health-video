@@ -1,0 +1,7 @@
+zhipuai
+openai
+static-ffmpeg
+requests
+python-dotenv
+pydantic
+tenacity
