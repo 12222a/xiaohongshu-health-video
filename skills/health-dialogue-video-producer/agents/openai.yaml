@@ -1,0 +1,4 @@
+interface:
+  display_name: "Health Dialogue Video Producer"
+  short_description: "Daily XHS health dialogue video with compliance and review ops"
+  default_prompt: "Generate one compliant daily Xiaohongshu health dialogue video from selected topic, then deliver review package and archive via Obsidian webhook."

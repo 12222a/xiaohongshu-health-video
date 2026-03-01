@@ -1,0 +1,55 @@
+﻿{
+  "workflow_id": "health-dialogue-daily-v1",
+  "timezone": "Asia/Shanghai",
+  "agents": [
+    {
+      "name": "TrendScoutAgent",
+      "skill": "xhs-topic-miner",
+      "trigger": {"type": "cron", "expression": "0 9 * * *"},
+      "input": {"platform": "xhs", "window_hours": 24, "min_candidates": 10, "max_candidates": 20},
+      "output": "topic_candidates"
+    },
+    {
+      "name": "TopicGateAgent",
+      "skill": "topic-approval-gate",
+      "trigger": {"type": "event", "after": "TrendScoutAgent"},
+      "input": {"topic_source": "topic_candidates", "manual_timeout": "13:30"},
+      "fallback": {"strategy": "rank_top_1", "mark_auto_selected": true},
+      "output": "selected_topic"
+    },
+    {
+      "name": "HealthVideoProducerAgent",
+      "skill": "health-dialogue-video-producer",
+      "trigger": {"type": "cron", "expression": "0 14 * * *"},
+      "input": {
+        "selected_topic": "TopicGateAgent.selected_topic",
+        "platform": "xhs",
+        "ratio": "9:16",
+        "duration_sec_target": 75,
+        "personas": ["male_nutritionist", "female_food_scientist"],
+        "tts_policy": {"primary": "elevenlabs", "fallback": "edge-tts"},
+        "compliance_level": "strict"
+      },
+      "output": "video_artifacts"
+    },
+    {
+      "name": "ComplianceAgent",
+      "skill": "health-claim-guard",
+      "trigger": {"type": "event", "after": "HealthVideoProducerAgent"},
+      "input": {"artifacts": "video_artifacts"},
+      "retry": {"max_rewrites": 1, "on_fail": "block_delivery"},
+      "output": "compliance_result"
+    },
+    {
+      "name": "DeliveryAgent",
+      "skill": "review-and-archive",
+      "trigger": {"type": "event", "after": "ComplianceAgent", "condition": "passed"},
+      "input": {
+        "artifacts": "video_artifacts",
+        "review_channel": "health-video-review",
+        "obsidian_mode": "webhook-bridge"
+      },
+      "output": "delivery_result"
+    }
+  ]
+}

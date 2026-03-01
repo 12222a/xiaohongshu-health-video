@@ -1,0 +1,32 @@
+﻿{
+  "version": "1.0.0",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "ratio": "9:16"
+  },
+  "headline": {
+    "max_chars": 12,
+    "font": "Microsoft YaHei",
+    "font_size": 84,
+    "line_height": 1.15,
+    "color": "#FFFFFF",
+    "stroke_color": "#111111",
+    "stroke_width": 4,
+    "x": "(w-text_w)/2",
+    "y": "h*0.36"
+  },
+  "background": {
+    "gradient_start": "#161A2B",
+    "gradient_end": "#0B0E1A",
+    "vignette_strength": 0.18
+  },
+  "badge": {
+    "text": "专家解读",
+    "font_size": 38,
+    "bg": "#FF6B35",
+    "fg": "#FFFFFF",
+    "x": "w*0.07",
+    "y": "h*0.08"
+  }
+}

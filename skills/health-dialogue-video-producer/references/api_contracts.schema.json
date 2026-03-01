@@ -1,0 +1,101 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Health Dialogue Video Contracts",
+  "type": "object",
+  "definitions": {
+    "TopicCandidate": {
+      "type": "object",
+      "required": [
+        "topic_id",
+        "title",
+        "source_url",
+        "author_follower_count",
+        "engagement_score",
+        "viral_reason",
+        "window_start",
+        "window_end"
+      ],
+      "properties": {
+        "topic_id": {"type": "string"},
+        "title": {"type": "string"},
+        "source_url": {"type": "string"},
+        "author_follower_count": {"type": "integer"},
+        "engagement_score": {"type": "number"},
+        "viral_reason": {"type": "string"},
+        "window_start": {"type": "string"},
+        "window_end": {"type": "string"}
+      }
+    },
+    "TopicSelectionEvent": {
+      "type": "object",
+      "required": ["date", "selected_topic_id", "selector"],
+      "properties": {
+        "date": {"type": "string"},
+        "selected_topic_id": {"type": "string"},
+        "selector": {"type": "string"},
+        "notes": {"type": "string"}
+      }
+    },
+    "VideoJobRequest": {
+      "type": "object",
+      "required": [
+        "job_id",
+        "topic_id",
+        "platform",
+        "ratio",
+        "duration_sec_target",
+        "personas",
+        "tts_policy",
+        "compliance_level"
+      ],
+      "properties": {
+        "job_id": {"type": "string"},
+        "topic_id": {"type": "string"},
+        "platform": {"type": "string"},
+        "ratio": {"type": "string"},
+        "duration_sec_target": {"type": "number"},
+        "personas": {"type": "array", "items": {"type": "string"}},
+        "tts_policy": {
+          "type": "object",
+          "required": ["primary", "fallback"],
+          "properties": {
+            "primary": {"type": "string"},
+            "fallback": {"type": "string"}
+          }
+        },
+        "compliance_level": {"type": "string"}
+      }
+    },
+    "VideoArtifactManifest": {
+      "type": "object",
+      "required": [
+        "job_id",
+        "final_video",
+        "cover_image",
+        "dialogue_image",
+        "health_doc_md",
+        "dialogue_script_json",
+        "qa_report_json"
+      ],
+      "properties": {
+        "job_id": {"type": "string"},
+        "final_video": {"type": "string"},
+        "cover_image": {"type": "string"},
+        "dialogue_image": {"type": "string"},
+        "health_doc_md": {"type": "string"},
+        "dialogue_script_json": {"type": "string"},
+        "qa_report_json": {"type": "string"}
+      }
+    },
+    "ObsidianArchiveWebhook": {
+      "type": "object",
+      "required": ["date", "topic", "manifest_url", "review_message_url"],
+      "properties": {
+        "date": {"type": "string"},
+        "topic": {"type": "string"},
+        "manifest_url": {"type": "string"},
+        "review_message_url": {"type": "string"}
+      }
+    }
+  }
+}
