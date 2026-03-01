@@ -88,11 +88,20 @@ def _generate_placeholder(path: Path, title: str, mode: str) -> str:
 
 
 def _generate_image_api(prompt: str, out_path: Path, model: str, size: str) -> bool:
-    api_key = os.getenv("OPENAI_API_KEY", "").strip()
+    api_key = (
+        os.getenv("IMAGE_API_KEY", "").strip()
+        or os.getenv("KIMI_API_KEY", "").strip()
+        or os.getenv("OPENAI_API_KEY", "").strip()
+    )
     if not api_key:
         return False
 
-    base_url = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1").rstrip("/")
+    base_url = (
+        os.getenv("IMAGE_BASE_URL", "").strip()
+        or os.getenv("KIMI_BASE_URL", "").strip()
+        or os.getenv("OPENAI_BASE_URL", "").strip()
+        or "https://api.moonshot.cn/v1"
+    ).rstrip("/")
     endpoint = f"{base_url}/images/generations"
 
     headers = {
@@ -155,7 +164,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--cover-output", type=Path)
     parser.add_argument("--dialogue-output", type=Path)
     parser.add_argument("--manifest-output", type=Path)
-    parser.add_argument("--model", default=os.getenv("IMAGE_MODEL", "gpt-image-1"))
+    parser.add_argument("--model", default=os.getenv("IMAGE_MODEL", os.getenv("KIMI_IMAGE_MODEL", "gpt-image-1")))
     return parser.parse_args()
 
 

@@ -1,6 +1,6 @@
 ---
 name: health-dialogue-video-producer
-description: Daily Xiaohongshu health-video production workflow with human topic approval, strict health-claim compliance, dual-expert dialogue scripting, dual-voice TTS (ElevenLabs with free fallback), image generation, video assembly, review delivery, and Obsidian webhook archival. Use when a multi-agent system must produce one 9:16 (60-90s) health interpretation video per day.
+description: Daily Xiaohongshu health-video production workflow with human topic approval, strict health-claim compliance, dual-expert dialogue scripting, dual-voice TTS (ElevenLabs with free fallback), image generation, video assembly, Feishu-first review delivery, and Obsidian webhook archival fallback. Use when a multi-agent system must produce one 9:16 (60-90s) health interpretation video per day.
 ---
 
 # Health Dialogue Video Producer
@@ -62,16 +62,22 @@ py scripts/write_obsidian_webhook.py --topic "How to use avocado better" --manif
 ```
 
 ## Required Environment Variables
-1. OPENAI_API_KEY
-2. OPENAI_BASE_URL (optional)
+1. KIMI_API_KEY
+2. KIMI_BASE_URL (optional, default `https://api.moonshot.cn/v1`)
 3. HEALTH_DOC_MODEL (optional)
 4. DIALOGUE_MODEL (optional)
-5. IMAGE_MODEL (optional)
+5. IMAGE_API_KEY / IMAGE_BASE_URL / IMAGE_MODEL (optional; if not available use placeholder image fallback)
 6. ELEVENLABS_API_KEY
 7. ELEVENLABS_VOICE_ID_MALE
 8. ELEVENLABS_VOICE_ID_FEMALE
-9. REVIEW_WEBHOOK_URL
-10. OBSIDIAN_WEBHOOK_URL
+9. FEISHU_APP_ID
+10. FEISHU_APP_SECRET
+11. FEISHU_RECEIVE_ID
+12. FEISHU_RECEIVE_ID_TYPE (optional, default `chat_id`)
+13. FEISHU_MIN_UPLOAD_MB (optional, default `0`)
+14. FEISHU_MAX_UPLOAD_MB (optional, default `28`)
+15. OBSIDIAN_WEBHOOK_URL (fallback)
+16. REVIEW_WEBHOOK_URL (legacy generic webhook mode, optional)
 
 ## References
 1. references/prompt_health_doc.md

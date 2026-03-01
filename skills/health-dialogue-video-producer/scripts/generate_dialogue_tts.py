@@ -52,11 +52,15 @@ def _strip_fence(content: str) -> str:
 
 
 def _call_dialogue_model(topic: str, health_doc: str, prompt_text: str, model: str) -> dict[str, Any]:
-    api_key = os.getenv("OPENAI_API_KEY", "").strip()
+    api_key = os.getenv("KIMI_API_KEY", "").strip() or os.getenv("OPENAI_API_KEY", "").strip()
     if not api_key:
-        raise RuntimeError("OPENAI_API_KEY not set")
+        raise RuntimeError("KIMI_API_KEY not set")
 
-    base_url = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1").rstrip("/")
+    base_url = (
+        os.getenv("KIMI_BASE_URL", "").strip()
+        or os.getenv("OPENAI_BASE_URL", "").strip()
+        or "https://api.moonshot.cn/v1"
+    ).rstrip("/")
     endpoint = f"{base_url}/chat/completions"
 
     payload = {
@@ -225,7 +229,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--output-dialogue-json", type=Path)
     parser.add_argument("--output-report-json", type=Path)
-    parser.add_argument("--model", default=os.getenv("DIALOGUE_MODEL", "gpt-4.1-mini"))
+    parser.add_argument(
+        "--model",
+        default=os.getenv("DIALOGUE_MODEL", os.getenv("KIMI_TEXT_MODEL", "moonshot-v1-8k")),
+    )
     parser.add_argument("--min-turns", type=int, default=10)
     parser.add_argument("--max-turns", type=int, default=12)
     parser.add_argument("--force-fallback", action="store_true")
